@@ -1,0 +1,29 @@
+﻿FUMÊ v1.4 - escurecedor de tela para Windows 10 e 11 (64 bits)
+
+ESTA PASTA É A VERSÃO SEM INSTALAÇÃO
+1. Extraia a pasta inteira do ZIP para um lugar fixo, como Documentos.
+2. Abra o Fume.exe.
+3. Se mudar a pasta de lugar, abra o Fume.exe uma vez no lugar novo.
+
+INICIAR COM O WINDOWS
+Vem ligado. Para tirar, desmarque "Iniciar com o Windows" no painel.
+Ao ligar o computador, ele fica só no ícone perto do relógio e volta
+ligado ou desligado, como estava antes.
+Antes de apagar esta pasta, desmarque essa opção.
+
+TEXTURAS
+"Minha imagem" aceita PNG, JPG, BMP e GIF (sem animação). Imagens de até
+512 x 512 se repetem; as maiores cobrem a tela. Não mova nem apague a
+imagem escolhida.
+
+ATALHOS
+Ctrl+Alt+F          liga e desliga
+Ctrl+Alt+Page Up    escurece mais
+Ctrl+Alt+Page Down  clareia
+
+Fechar no X deixa o programa ativo perto do relógio.
+Para encerrar, use "Sair do programa".
+
+PARA MODIFICAR
+O código está em Fume.cs. Depois de alterar, feche o programa e abra o
+compilar.bat, que gera o Fume.exe de novo com o compilador do Windows.
