@@ -4,7 +4,7 @@
 
 Escurece a tela do Windows com o mesmo efeito "fumê" que os sites usam atrás de avisos e banners. Também tem filtros de luz e texturas.
 
-![Painel do Fumê com a prévia](imagens/com-previa.png)
+![Painel do Fumê sobre uma paisagem: metade normal, metade escurecida](imagens/capa.png)
 
 ## Baixar
 
